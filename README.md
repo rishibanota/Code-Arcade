@@ -1,5 +1,7 @@
 # 🎮 CODE ARCADE
 
+[![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/)
+
 Six coding mini-games in one web app, served from **Termux** on your phone.
 No internet, no npm, no pip — just Python's standard library.
 
